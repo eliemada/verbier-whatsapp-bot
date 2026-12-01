@@ -1,4 +1,4 @@
-FROM node:24.22.3-alpine
+FROM node:24.23.0-alpine
 RUN apk add --no-cache font-dejavu
 WORKDIR /app
 COPY package*.json ./
